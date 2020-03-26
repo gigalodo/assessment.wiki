@@ -4,7 +4,8 @@
 
 ### 制約事項
 Chrome でしか動作しません。
-
+edgeも可。
+filename="${dirname}/hourly-topsong-`date +'%Y%m%d%H%M'`.xml"
 
 ### 診断結果
 [こちら](Results)
